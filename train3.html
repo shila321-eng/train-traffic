@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Work Sans"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-black dark:text-white">
+<div class="flex h-screen flex-col">
+<header class="flex items-center p-4 border-b border-white/10 dark:border-white/10 sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-10">
+<button class="p-2 -ml-2">
+<span class="material-symbols-outlined"> arrow_back </span>
+</button>
+<h1 class="text-lg font-bold text-center flex-1 pr-8">Command Center</h1>
+</header>
+<main class="flex-1 overflow-y-auto">
+<div class="p-4 space-y-6">
+<section>
+<h2 class="text-xl font-bold mb-4">AI Decision Override</h2>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-4 bg-white/5 dark:bg-white/5 rounded-lg">
+<div>
+<p class="font-medium">Delay Departure</p>
+<p class="text-sm text-black/60 dark:text-white/60">Train 12345</p>
+</div>
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-white/10 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div>
+<textarea class="form-textarea w-full rounded-lg border-white/20 bg-transparent focus:border-primary focus:ring-primary placeholder-white/60 min-h-[120px]" placeholder="Reason for Override"></textarea>
+</div>
+<div class="flex justify-end">
+<button class="bg-primary text-white font-bold py-2 px-6 rounded-lg">Submit Override</button>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-bold mb-4">Performance Dashboard</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white/5 dark:bg-white/5 p-4 rounded-lg">
+<p class="text-sm text-black/60 dark:text-white/60">Punctuality</p>
+<p class="text-2xl font-bold">95%</p>
+</div>
+<div class="bg-white/5 dark:bg-white/5 p-4 rounded-lg">
+<p class="text-sm text-black/60 dark:text-white/60">Throughput</p>
+<p class="text-2xl font-bold">120</p>
+<p class="text-xs text-black/60 dark:text-white/60">Trains/Day</p>
+</div>
+<div class="col-span-2 bg-white/5 dark:bg-white/5 p-4 rounded-lg">
+<p class="text-sm text-black/60 dark:text-white/60">Average Delay</p>
+<p class="text-2xl font-bold">15 min</p>
+</div>
+</div>
+</section>
+<section>
+<div class="bg-white/5 dark:bg-white/5 p-4 rounded-lg">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-medium">Punctuality Trend</p>
+<p class="text-sm text-black/60 dark:text-white/60">Last 7 Days</p>
+</div>
+<div class="text-right">
+<p class="text-3xl font-bold">95%</p>
+<div class="flex items-center justify-end text-green-500">
+<span class="material-symbols-outlined text-base"> trending_up </span>
+<p class="text-sm font-medium">+2%</p>
+</div>
+</div>
+</div>
+<div class="mt-4 h-40">
+<svg fill="none" height="100%" preserveAspectRatio="none" viewBox="0 0 472 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="chart-gradient" x1="0" x2="0" y1="0" y2="150">
+<stop stop-color="#ea2a33" stop-opacity="0.5"></stop>
+<stop offset="1" stop-color="#ea2a33" stop-opacity="0"></stop>
+</linearGradient>
+</defs>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V150H0V109Z" fill="url(#chart-gradient)"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="#ea2a33" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+<div class="flex justify-between text-xs text-black/60 dark:text-white/60 mt-2">
+<span>Mon</span>
+<span>Tue</span>
+<span>Wed</span>
+<span>Thu</span>
+<span>Fri</span>
+<span>Sat</span>
+<span>Sun</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-white/10 dark:border-white/10">
+<nav class="flex justify-around p-2">
+<a class="flex flex-col items-center gap-1 text-black/60 dark:text-white/60 p-2" href="#">
+<span class="material-symbols-outlined">map</span>
+<span class="text-xs">Map</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary p-2 bg-primary/10 rounded-full px-4" href="#">
+<span class="material-symbols-outlined">toc</span>
+<span class="text-xs">Command</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-black/60 dark:text-white/60 p-2" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="text-xs">Performance</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-black/60 dark:text-white/60 p-2" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-xs">Settings</span>
+</a>
+</nav>
+<div class="h-safe-area-bottom"></div>
+</footer>
+</div>
+
+</body></html>

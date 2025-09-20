@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a2a",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Work Sans"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex h-screen flex-col">
+<header class="flex shrink-0 items-center justify-between p-4">
+<button class="flex h-10 w-10 items-center justify-center text-black dark:text-white">
+<span class="material-symbols-outlined text-2xl"> arrow_back </span>
+</button>
+<h1 class="text-lg font-bold text-black dark:text-white">Settings</h1>
+<div class="h-10 w-10"></div>
+</header>
+<main class="flex-1 overflow-y-auto">
+<div class="divide-y divide-primary/20 dark:divide-primary/30">
+<div class="flex items-center gap-4 p-4">
+<img alt="User avatar" class="h-16 w-16 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH2RllIZfTRoTPZUZdGrDoi7SlE3LRQ0JxnhyZAMrsg6qTAvWhJa1aRuFFxbfszUxJOGmQPXoAidl0HAEWlCP2aTPDAwVzAlx693Aozc1fqQQhH_5CHXNJD17oziFIRVAqf8Z4eOIYCz1CbzCgXA17PbYJzScGUR-rPrZFAzkvhdWAeyf0ukjtto9wcS0p9-daDp-E5bc0AAV_-ArB8UG0MOTIr3y16ZrPs3UKK2nQVriGtu08kdmxfgtXieSshE3WzNq-9QkRNu8"/>
+<div>
+<p class="font-bold text-black dark:text-white">Profile</p>
+<p class="text-sm text-black/60 dark:text-white/60">View profile</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-black/60 dark:text-white/60"> chevron_right </span>
+</div>
+<div class="flex items-center gap-4 p-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary"> notifications </span>
+</div>
+<div>
+<p class="font-bold text-black dark:text-white">Notifications</p>
+<p class="text-sm text-black/60 dark:text-white/60">Manage your notification preferences</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-black/60 dark:text-white/60"> chevron_right </span>
+</div>
+<div class="flex items-center gap-4 p-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary"> settings </span>
+</div>
+<div>
+<p class="font-bold text-black dark:text-white">App Settings</p>
+<p class="text-sm text-black/60 dark:text-white/60">Manage app settings</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-black/60 dark:text-white/60"> chevron_right </span>
+</div>
+<div class="flex items-center gap-4 p-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary"> security </span>
+</div>
+<div>
+<p class="font-bold text-black dark:text-white">Security</p>
+<p class="text-sm text-black/60 dark:text-white/60">Password and security options</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-black/60 dark:text-white/60"> chevron_right </span>
+</div>
+<div class="flex items-center gap-4 p-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary"> help_outline </span>
+</div>
+<div>
+<p class="font-bold text-black dark:text-white">Help &amp; Support</p>
+<p class="text-sm text-black/60 dark:text-white/60">Get help and support</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-black/60 dark:text-white/60"> chevron_right </span>
+</div>
+<div class="p-4">
+<button class="w-full rounded-lg bg-primary/10 py-3 text-center font-bold text-primary dark:bg-primary/20">Log Out</button>
+</div>
+</div>
+</main>
+<nav class="flex shrink-0 items-center justify-around border-t border-primary/20 bg-background-light py-2 dark:border-primary/30 dark:bg-background-dark">
+<a class="flex flex-col items-center gap-1 text-black/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined"> map </span>
+<span class="text-xs">Map</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-black/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined"> list_alt </span>
+<span class="text-xs">Command</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-black/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined"> leaderboard </span>
+<span class="text-xs">Performance</span>
+</a>
+<a class="flex flex-col items-center gap-1 rounded-full bg-primary/10 px-4 py-1 text-primary dark:bg-primary/20" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;"> settings </span>
+<span class="text-xs font-bold">Settings</span>
+</a>
+</nav>
+</div>
+
+</body></html>

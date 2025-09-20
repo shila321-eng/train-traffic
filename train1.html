@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Pravah Marg AISTO Login</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Work+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ea2a33",
+            "background-light": "#f8f6f6",
+            "background-dark": "#211111",
+          },
+          fontFamily: {
+            "display": ["Work Sans"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative min-h-screen w-full flex flex-col items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-background-light dark:bg-background-dark opacity-50 dark:opacity-70"></div>
+<img alt="Train background" class="w-full h-full object-cover opacity-30 dark:opacity-20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBICZcqEHITjg00lUnv3F8XB1FRI9zUV1ltt_XEnkKQJtB9CRNnYUbSsEeeYf6ZZHrsuIPXGDeEYMTj5Soy_pG86bMC_Ey-8dHT3fOa2ZJ2GX9aHOk1I5tkJP3zELGL06Cew9b-vVvPX2_0Lq0K49lBu1dGoxYriEIrL-OjMsmuZBLbcUwd_yQEywKsrFUCH9Vy3fYp5dAeCvyI_OHgHV65a3nPa1XcJWiD1nh8HbaN_O-ajfmHsxJ9xeeLJx3CwDVnQj4C1fxRXXU"/>
+</div>
+<div class="relative z-10 flex flex-col items-center justify-center w-full max-w-sm px-4">
+<div class="bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-8 rounded-xl shadow-2xl w-full">
+<div class="text-center mb-8">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-gray-100">Pravah Marg AISTO</h1>
+<p class="text-gray-600 dark:text-gray-400 mt-2">Sign in to continue</p>
+</div>
+<form class="space-y-6">
+<div>
+<label class="sr-only" for="username">Username</label>
+<input class="form-input w-full rounded-lg h-14 p-4 text-base font-normal bg-gray-200 dark:bg-gray-800 border-transparent focus:border-primary focus:ring-primary text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400" id="username" name="username" placeholder="Username" required="" type="text"/>
+</div>
+<div>
+<label class="sr-only" for="password">Password</label>
+<input class="form-input w-full rounded-lg h-14 p-4 text-base font-normal bg-gray-200 dark:bg-gray-800 border-transparent focus:border-primary focus:ring-primary text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400" id="password" name="password" placeholder="Password" required="" type="password"/>
+</div>
+<div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-base font-bold text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-colors" type="submit">
+              Login
+            </button>
+</div>
+</form>
+<div class="text-center mt-6">
+<a class="text-sm font-medium text-primary hover:text-primary/80" href="#">Forgot Password?</a>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>
